@@ -1,0 +1,103 @@
+🚜 自动化与效率提升
+Automate (1063)：自动化之王，箱子连机器自动加工。
+
+Tractor Mod (1401)：多功能拖拉机，一键耕种收割。
+
+CJB Cheats Menu (4)：内置作弊菜单，功能超全。
+
+Skull Cavern Elevator (963)：骷髅矿洞加电梯，分层直达。
+
+Chests Anywhere (518)：随时随地存取所有箱子。
+
+Bigger Backpack (1845)：背包扩到48格，皮埃尔处买。
+
+Fast Animations (1089)：加速敲晶石、吃东西等动画。
+
+Wear More Rings (3214)：增加戒指栏位，最多戴20+个。
+
+Better Ranching (859)：显示动物能否挤奶/抚摸，防手误。
+
+Automatic Gates (3109)：靠近栅栏门自动开关。
+
+Fast Petting (5039)：一键抚摸所有动物。
+
+Horse Overhaul (15711)：马匹变瘦、能穿缝隙、可戴帽子。
+
+No Fence Decay (20802)：栅栏永不损坏。
+
+Movement Speed (2736)：自定义玩家移速和蓄力时间。
+
+Convenient Inventory (10384)：一键整理堆叠到附近箱子。
+
+📊 信息显示与辅助
+NPC Map Locations (239)：地图实时显示NPC位置。
+
+Lookup Anything (541)：按F1查一切（礼物、作物等）。
+
+UI Info Suite2 (7098)：屏幕下方显示天气、猪车、经验等。
+
+Data Layers (1691)：显示耕地、灌溉、肥料覆盖图层。
+
+Gift Taste Helper (21001)：日历悬停显示NPC最爱礼物。
+
+Range Display (1179)：显示洒水器、稻草人范围。
+
+Experience Bars (509)：技能经验条可视化。
+
+Enemy Health Bars (193)：显示怪物血条。
+
+TimeSpeed (169)：调节游戏时间流速或冻结。
+
+To-Dew (7409)：游戏内待办事项列表。
+
+Event Lookup (8505)：查找和重播事件。
+
+Mod Update Menu (2536)：启动时检查MOD/SMAPI更新。
+
+🌱 内容扩展与玩法
+Stardew Valley Expanded (SVE, 3753)：大型扩展，新地图/NPC/剧情。
+
+Ridgeside Village (7286)：里奇赛德村，新增50+ NPC等。
+
+East Scarp (5787)：东斯卡普，海边新社区。
+
+DeepWoods (2571)：秘密森林延伸，程序生成无限森林。
+
+Canon-Friendly Dialogue Expansion (2544)：给村民加2500+新对话。
+
+PPJA - Artisan Valley (1962)：新增20+机器和150+物品。
+
+PPJA - Fruits and Veggies (1596)：大量新作物。
+
+Better Junimos (2221)：祝尼魔可种地、施肥、范围增大。
+
+Wear More Rings (3214)：（与8重复）允许佩戴更多戒指。
+
+Mobile Phone (6523)：手机模组，给NPC打电话。
+
+Part of the Community (923)：交谈时附近NPC也加好感。
+
+Friends Forever (1738)：NPC和动物好感度不下降。
+
+Visible Fish (8897)：水中显示当前能钓到的鱼。
+
+⚙️ 前置与必备框架
+SMAPI (2400)：装MOD必须的API，没有它别的都用不了。
+
+Content Patcher (1915)：内容补丁，几乎所有MOD的前置。
+
+Generic Mod Config Menu (5098)：游戏内统一管理所有MOD设置。
+
+SpaceCore (1348)：许多大型MOD依赖的前置库。
+
+StardewHack (3213)：一些功能MOD的基础库。
+
+Farm Type Manager (FTM, 3231)：自定义地图生成物的框架。
+
+Producer Framework Mod (PFM, 4970)：自定义生产类机器的框架。
+
+Expanded Preconditions Utility (6529)：前置条件系统扩展。
+
+SAAT - Audio API (10747)：自定义音频的API。
+
+Mail Framework Mod (1536)：自定义邮件系统的框架。
