@@ -146,11 +146,6 @@ python tools\package_release.py --only windows --verify
 
 更多版本变化见 [CHANGELOG.md](CHANGELOG.md)。
 
-## 历史版本
-
-`历史文件/` 收录了更新日志中的全部历史版本，整理说明见 [历史文件/README.md](历史文件/README.md)。
-
-可直接发送的压缩包在 `历史文件/打包/`，已按系统 / 架构标注并排除「工具箱」，完整列表见 [历史文件/打包/打包清单.md](历史文件/打包/打包清单.md)。
 
 ## 致谢
 
