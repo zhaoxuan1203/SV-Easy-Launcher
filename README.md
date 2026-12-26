@@ -52,14 +52,6 @@
 
 ## 快速开始
 
-### 发布包
-
-- Windows 完整包：[`发布/SV Easy Launcher.7z`](发布/SV%20Easy%20Launcher.7z)
-- Windows 单文件版：[`dist/SV_Easy_Launcher.pyw`](dist/SV_Easy_Launcher.pyw)
-
-Windows 完整包解压后双击 `SV Easy Launcher.pyw`。如果电脑没有安装 Python，可先运行同目录的 `安装Python3.bat`（通过 winget 安装 Python 3.14）。
-
-Linux / macOS 可参考仓库中的 `使用说明-Linux.txt`、`使用说明-macOS.txt`，从源码运行或使用历史上对应平台的分发包。
 
 ### 从源码运行
 
