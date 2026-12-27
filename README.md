@@ -1,7 +1,7 @@
 [Uploading README.md…]()
 # SV Easy Launcher
 
-一个为《星露谷物语》（Stardew Valley）设计的开源启动器：启动原版或 SMAPI、管理模组、安装压缩包、备份存档、查询模组，也可以从 Steam 下载旧版游戏实例。
+一个用AI制作的为《星露谷物语》（Stardew Valley）设计的开源启动器：启动原版或 SMAPI、管理模组、安装压缩包、备份存档、查询模组，也可以从 Steam 下载旧版游戏实例。
 
 > 当前源码版本：**1.8**  
 > 当前 Windows 发布包为 1.8；Linux / macOS 的实例下载已在源码中实现初版，仍需真机验证和补充 Manifest，尚未打包发布。
