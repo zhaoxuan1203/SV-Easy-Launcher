@@ -56,6 +56,7 @@
 ### 从源码运行
 
 需要 **Python 3**（建议 3.9 或更新，需带 tkinter）：
+注意：w.py即为SV Easy Launcher.pyw，w.py为内部版本号。
 
 ```powershell
 python w.py
